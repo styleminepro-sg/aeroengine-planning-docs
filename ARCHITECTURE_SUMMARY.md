@@ -1,15 +1,18 @@
-# AATISH'S BOEING AEROENGINE EXPLORER
+# Aeroengine Explorer
+
+> **Document status:** Planning draft. Listed features, measurements, and targets are proposals unless confirmed in the working application. This is an independent educational project and is not affiliated with Boeing or another aerospace company.
+
 ## Architecture Summary & Handoff Document
 
 **Prepared:** August 2026  
-**Status:** Architecture Phase Complete  
-**Ready For:** Implementation Phase  
+**Status:** Planning draft  
+**Purpose:** Planning reference; verify implementation in the application.  
 
 ---
 
 ## Executive Summary
 
-The Boeing Aeroengine Explorer project has completed its **Architecture Phase**, delivering a comprehensive engineering foundation for building a production-quality aerospace visualization web application. All documentation, specifications, design systems, and implementation roadmaps are complete and ready for development.
+This repository collects planning documents for the Aeroengine Explorer. The plans describe a proposed browser-based visualization; they do not confirm that the listed features are implemented or production-ready.
 
 ### Key Deliverables
 
@@ -553,3 +556,7 @@ The project is **ready for implementation** beginning with Phase 1: Foundation. 
 ---
 
 *For questions or clarifications, refer to the detailed documentation or contact the architecture team.*
+
+---
+
+More projects are in development. Updates will be shared in the repository READMEs as new work is ready.
