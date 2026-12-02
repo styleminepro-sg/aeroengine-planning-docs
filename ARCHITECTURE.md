@@ -1,9 +1,11 @@
-# AATISH'S BOEING AEROENGINE EXPLORER
+# Aeroengine Explorer
+
+> **Document status:** Planning draft. Listed features, measurements, and targets are proposals unless confirmed in the working application. This is an independent educational project and is not affiliated with Boeing or another aerospace company.
+
 ## Technical Architecture Document
 
 **Version:** 1.0  
 **Date:** August 2026  
-**Architect:** Senior Software Architect  
 
 ---
 
@@ -953,3 +955,7 @@ README.md (Quick start)
 **End of Architecture Document**
 
 *Maintained by Software Architecture team. Updated when architecture changes require.*
+
+---
+
+More projects are in development. Updates will be shared in the repository READMEs as new work is ready.
