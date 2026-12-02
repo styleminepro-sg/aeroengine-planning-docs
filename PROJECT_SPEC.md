@@ -1,10 +1,12 @@
-# AATISH'S BOEING AEROENGINE EXPLORER
+# Aeroengine Explorer
+
+> **Document status:** Planning draft. Listed features, measurements, and targets are proposals unless confirmed in the working application. This is an independent educational project and is not affiliated with Boeing or another aerospace company.
+
 ## Project Specification & Requirements
 
 **Version:** 1.0  
 **Status:** Architecture Phase  
 **Date:** August 2026  
-**Project Director:** Software Architecture Team  
 
 ---
 
@@ -447,3 +449,7 @@ The uploaded turbofan blueprint image serves as the primary design reference for
 **End of Project Specification**
 
 *This document is maintained by the Software Architecture team and updated as requirements evolve.*
+
+---
+
+More projects are in development. Updates will be shared in the repository READMEs as new work is ready.
