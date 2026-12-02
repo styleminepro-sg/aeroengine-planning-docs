@@ -1,9 +1,11 @@
-# AATISH'S BOEING AEROENGINE EXPLORER
+# Aeroengine Explorer
+
+> **Document status:** Planning draft. Listed features, measurements, and targets are proposals unless confirmed in the working application. This is an independent educational project and is not affiliated with Boeing or another aerospace company.
+
 ## Design System & UI/UX Specifications
 
 **Version:** 1.0  
 **Date:** August 2026  
-**Design Architect:** Premium UX Systems  
 
 ---
 
@@ -746,3 +748,7 @@ Each component includes:
 **End of Design System Document**
 
 *Maintained by Design team. Updated for each major design iteration.*
+
+---
+
+More projects are in development. Updates will be shared in the repository READMEs as new work is ready.
