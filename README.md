@@ -4,20 +4,21 @@ Planning and design documents for an independent browser-based turbofan visualiz
 
 ## About this repository
 
-This repository holds the project brief, architecture notes, design system, module plans, roadmap, and task breakdown. It documents the intended direction of the project; planned features may not yet exist in the implementation.
+This repository holds the project brief, architecture notes, design system, module plans, roadmap, and task breakdown. These documents describe the intended direction; planned features may not yet exist in the application.
 
 ## Documents
 
-- `PROJECT_SPEC.md` — project goals and requirements
-- `ARCHITECTURE.md` — technical structure
-- `DESIGN_SYSTEM.md` — visual and interaction guidelines
-- `MODULES.md` — planned module responsibilities
-- `ROADMAP.md` — development stages
-- `TASKS.md` — implementation checklist
+- [Project specification](PROJECT_SPEC.md)
+- [Architecture](ARCHITECTURE.md)
+- [Architecture summary](ARCHITECTURE_SUMMARY.md)
+- [Design system](DESIGN_SYSTEM.md)
+- [Module plan](MODULES.md)
+- [Roadmap](ROADMAP-1.md)
+- [Task list](TASKS.md)
 
 ## Project status
 
-These files are planning material for an educational project. They do not represent certified aerospace software or an affiliation with Boeing or another aerospace company.
+Planning material for an educational project. It is not certified aerospace software and is not affiliated with Boeing or another aerospace company.
 
 ## Upcoming projects
 
